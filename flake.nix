@@ -9,7 +9,8 @@
     yt-x.url = "github:Benexl/yt-x";
 
     zen-browser = {
-      url = "github:youwen5/zen-browser-flake";
+      #url = "github:youwen5/zen-browser-flake";
+      url = "github:youwen5/zen-browser-flake/458cd16";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
