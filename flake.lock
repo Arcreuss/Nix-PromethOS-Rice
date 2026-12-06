@@ -100,11 +100,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1790852073,
-        "narHash": "sha256-d6klY3ZiTTcP0MGZUo2mr2ICdYaWcd/RmGfgC2Bzy6k=",
+        "lastModified": 1795790601,
+        "narHash": "sha256-gvbR/BklPEM0ncwQhEXdRk5EF1APVAFyRThYhq+hHvI=",
         "owner": "Benexl",
         "repo": "yt-x",
-        "rev": "d7e30982ae13682fdf060055d9ba7dda598f4228",
+        "rev": "36831087bd807ab9105c5367b4c009b228e3d800",
         "type": "github"
       },
       "original": {
